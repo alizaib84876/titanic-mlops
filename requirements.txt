@@ -1,0 +1,19 @@
+# Apache Airflow
+apache-airflow==2.9.1
+
+# MLflow
+mlflow==2.13.0
+
+# Machine Learning
+scikit-learn==1.4.2
+pandas==2.1.4
+numpy==1.26.4
+
+# Airflow Providers
+apache-airflow-providers-common-sql==1.11.1
+
+# Database (used by Airflow metadata)
+psycopg2-binary==2.9.9
+
+# HTTP / API
+requests==2.31.0
